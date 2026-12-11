@@ -1,0 +1,9 @@
+{
+  "job": "AX-RIBS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Twenty-four bilateral adult female reference rib morphologies, including typical, first, second, tenth and free floating variants, with a sternal orientation reference, three cardinal native tissue cuts, registered sixth-rib open groove detail and 24 SKL2 respiratory joint roles.",
+  "openScope": "The dry rib preparation omits the pleural soft-tissue walls and the intercostal fascial covering. Both spaces are anatomically open in these sources. The educational rib kinematics use prescribed local rotations; donor registration, measured respiratory excursions, costal cartilage tissue, muscle loads, clinical review and visitor-runtime acceptance remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2"
+}

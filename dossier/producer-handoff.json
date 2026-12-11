@@ -1,0 +1,348 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "AX-RIBS",
+  "jobIds": [
+    "AX-RIBS"
+  ],
+  "assetId": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2",
+  "wave": 73,
+  "producer": "w73-p2-ax-ribs-bilateral-1-to-12",
+  "status": "engineering-candidate",
+  "scope": "Twenty-four bilateral adult female reference rib morphologies, including typical, first, second, tenth and free floating variants, with a sternal orientation reference, three cardinal native tissue cuts, registered sixth-rib open groove detail and 24 SKL2 respiratory joint roles.",
+  "openScope": [
+    "The dry rib preparation omits the pleural soft-tissue walls and the intercostal fascial covering. Both spaces are anatomically open in these sources. The educational rib kinematics use prescribed local rotations; donor registration, measured respiratory excursions, costal cartilage tissue, muscle loads, clinical review and visitor-runtime acceptance remain open."
+  ],
+  "packageRoot": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2",
+  "technicalStatus": "pass",
+  "modelValidationStatus": "pass",
+  "reopenMatch": true,
+  "cavityIriGate": {
+    "pass": true,
+    "reason": "User-approved open-anatomy criterion",
+    "qualifyingClosedPicks": 0,
+    "nonActuatingNativeRegionReferences": [
+      "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#thoracic-intercostal-pleural-cage-cavity",
+      "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#subcostal-neurovascular-groove-conduit-lumen"
+    ],
+    "registeredSections": [
+      {
+        "member": "outputs/sections/axial-mid-thoracic-rib-arch.json",
+        "memberSha256": "2f3c5e944cc5d5bf7987bb1d341a156c42dd7aacd8bb45c303d2c02d7550e6a1",
+        "plane": [
+          0.0,
+          1.0,
+          0.0,
+          0.022
+        ],
+        "sourceSha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+        "sourceMember": "outputs/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+        "wallTriangles": 1336,
+        "lumenTriangles": 0,
+        "picks": [
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 0,
+            "index_count": 93174
+          },
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 1,
+            "index_count": 4008
+          }
+        ]
+      },
+      {
+        "member": "outputs/sections/coronal-bilateral-rib-series.json",
+        "memberSha256": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f",
+        "plane": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "sourceSha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+        "sourceMember": "outputs/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+        "wallTriangles": 760,
+        "lumenTriangles": 0,
+        "picks": [
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 0,
+            "index_count": 132786
+          },
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 1,
+            "index_count": 2280
+          }
+        ]
+      },
+      {
+        "member": "outputs/sections/midsagittal-thoracic-ap-depth.json",
+        "memberSha256": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1",
+        "plane": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceSha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+        "sourceMember": "outputs/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+        "wallTriangles": 1146,
+        "lumenTriangles": 0,
+        "picks": [
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 0,
+            "index_count": 111468
+          },
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 1,
+            "index_count": 3438
+          }
+        ]
+      },
+      {
+        "member": "outputs/sections/coronal-right-sixth-rib-subcostal-groove.json",
+        "memberSha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2",
+        "plane": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "sourceSha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3",
+        "sourceMember": "outputs/right-sixth-rib-subcostal-groove.10d",
+        "wallTriangles": 748,
+        "lumenTriangles": 0,
+        "picks": [
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 0,
+            "index_count": 106221
+          },
+          {
+            "iri": "urn:qualia:anatomy:medical-atlas:thoracic:adult-reference:female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2:r2#costal-skeletal-tissue",
+            "surface_region": 1,
+            "index_count": 2244
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/selection.json",
+      "sha256": "cd8f0f6a5dccbc11cdc70456fabb1823830e9642bae8bce3b32b1c04432eeedd",
+      "bytes": 6433
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "sha256": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab",
+      "bytes": 6086447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/strict/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "sha256": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab",
+      "bytes": 6086447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/repack.vibe",
+      "sha256": "d4f3a19e5174b533309a648d0de9737beca4384e365799de75e0765ced2bd733",
+      "bytes": 1585
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/preview/review-receipt.json",
+      "sha256": "b75b202746741b1d63e69deaa87d0f62ecc49c1314ac5ec80f61317bd528c2cb",
+      "bytes": 3999
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/topology-and-openings.json",
+      "sha256": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673",
+      "bytes": 200177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/respiratory-kinematics.json",
+      "sha256": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e",
+      "bytes": 208944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/semantic-parity.json",
+      "sha256": "72598a22205ff886df1a87dd24ccaecddd8b31dca4f0dde71eab454b01befdf0",
+      "bytes": 19884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/hmc-member-sha256.json",
+      "sha256": "45eaca85c6c3202aab879a6a1ae5ccbf3b530facef2fb7d87b7cfbe4c6789c11",
+      "bytes": 2803
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/native-model-validation-receipt.json",
+      "sha256": "b00f4f1c959fa089cf57df51b33762099ace501dfba64342f8d0388ea9060c3e",
+      "bytes": 5611
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/strict-reopen.log",
+      "sha256": "1b5463552d09bc455cc0eb5e7d3e7cfb0e3444e7f8c58b6702859fe763d444cb",
+      "bytes": 641
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/verify-outputs.log",
+      "sha256": "ed8ea559d7f9dbab3b57f374cc4b2736aaf442d53dd3fe848c44021dbfaf41ae",
+      "bytes": 1601
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/model-parameter-ledger.json",
+      "sha256": "6942b52743ae39413374b4ec1702eaf767f3595efbddfaa4cd04fc7f53ad1226",
+      "bytes": 9172
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/preview/front-view-assumed.png",
+      "sha256": "af661f177110c7bb4edcd2c8db3f9fd868b0b364ad46e31702dc5d4a7c3aea4d",
+      "bytes": 681402
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/preview/side-view-assumed.png",
+      "sha256": "effd5c290479f057a9755f0c1e44089f86f99b79b2d4536376e13f2d1bcb12e6",
+      "bytes": 629983
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/preview/three-quarter-view-assumed.png",
+      "sha256": "3ab72b896cb4337a91651155c5e4df73d2ae4bcd78653f6c3e87d88d9a277337",
+      "bytes": 769970
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+      "bytes": 762560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.sdfb",
+      "sha256": "c276be9ec7f5267d5be5bd4426fc1cf230053945e1cf06548ecca08f5ae0f9c6",
+      "bytes": 316864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/sections/axial-mid-thoracic-rib-arch.json",
+      "sha256": "2f3c5e944cc5d5bf7987bb1d341a156c42dd7aacd8bb45c303d2c02d7550e6a1",
+      "bytes": 941
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/sections/coronal-bilateral-rib-series.json",
+      "sha256": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f",
+      "bytes": 940
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/sections/midsagittal-thoracic-ap-depth.json",
+      "sha256": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1",
+      "bytes": 941
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/authoring/full-field.vibe",
+      "sha256": "8e4ec6435fff195968579b8177219471bc10fb14007b2c6ba2f72b4dcb19b75a",
+      "bytes": 930351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/right-sixth-rib-subcostal-groove.10d",
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3",
+      "bytes": 235008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/right-sixth-rib-subcostal-groove.sdfb",
+      "sha256": "84e137926c7cf874dc24b33be6cc113fad16b14dd5def5098a28818dd8bc2ae9",
+      "bytes": 200512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/sections/coronal-right-sixth-rib-subcostal-groove.json",
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2",
+      "bytes": 940
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/authoring/groove.vibe",
+      "sha256": "ebf321390da7073208539e009eb7209736a79c7db4dc616cd897ad3623a17ad5",
+      "bytes": 55063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/element.n3",
+      "sha256": "5683e640340e32e9629350df6a69fd1d449acf76b881c6efbf3af274157bbba8",
+      "bytes": 38938
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/element.shacl.ttl",
+      "sha256": "b86fa187b924c2c26f654e307f8d3c9edb1643d1ea550bc4ebcf0674c3112eb7",
+      "bytes": 897
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/element.shex",
+      "sha256": "d2fc33bd266f74b5db23a37615ec18bb1fd4984e7160db4e801a1698fd69902e",
+      "bytes": 315
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/element.rules.n3",
+      "sha256": "154eb12c5a7976c45145d4e19880bfdaf603b4b4f1f6c49a763d5244d9814260",
+      "bytes": 609
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/manifest.q42.yaml",
+      "sha256": "c990a4c76ac19370ffbe07b09c7d92ee14d1cd4b8ff9411e548a8d8946dc1fb5",
+      "bytes": 780
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/element.q42",
+      "sha256": "c56a6ed3c0d35da6325e0db03b112ff5e9eef2b26359d3512e80d7160e38e9a1",
+      "bytes": 8000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "sha256": "7664f9c00735f57659f9c70fe1565d41963548bcccf3efd6cc25fd8b420b8fd4",
+      "bytes": 8000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/topology-and-openings.json",
+      "sha256": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673",
+      "bytes": 200177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/canonical-open-roles/export/respiratory-kinematics.json",
+      "sha256": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e",
+      "bytes": 208944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/author.py",
+      "sha256": "652df353cf291ac57de3207e609ca38fc1deda2414e4fa9e7e783219ea2627ec",
+      "bytes": 12392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/native_helpers.py",
+      "sha256": "b13a8b73e3db426dfb687c174017544638e3d4919845f1f210c667c34073549b",
+      "bytes": 25105
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/package_open_roles.py",
+      "sha256": "fcf88552cb4467f6f8282da9c6f162b527d48fa22e4ff817e88989126c5a7f6c",
+      "bytes": 27368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/ax-ribs-bilateral-1-to-12-r2/rebind_open_roles.py",
+      "sha256": "cbe1ad86d46f6496691adeba8592f7a1b0e99ecd1c00c891eff95ce916f1b844",
+      "bytes": 1050
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-72/evidence/packages/female-left-rib-1-r2/female-left-rib-1.10d",
+      "sha256": "ab972128902074e4569ae5ed0c89030d387144d80d6f0bf9fa0255e94ac98032",
+      "bytes": 244864
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-72/active-release.json",
+      "sha256": "8a1da5ac253d80fb5526587dbaa3a2f1f3e2b9f6e5255f02ba2aeefc8abe3005",
+      "bytes": 611696
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-73-dispatch/coordinator-decisions.json",
+      "sha256": "f65258f4e0f035300925e8fdac3c2a41e2e6fd8529597e1c954e4955a9e11441",
+      "bytes": 1282
+    }
+  ]
+}

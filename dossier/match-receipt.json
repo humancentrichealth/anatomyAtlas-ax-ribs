@@ -1,0 +1,638 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2",
+  "handoff_bytes": 17408,
+  "handoff_sha256": "75c355722fac8dc7375498fb25423b05dc0ccbe769029bb46d382ef0495290cc",
+  "checked_at": "2026-11-29T23:17:15.078227+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\selection.json",
+      "bytes": 6433,
+      "sha256": "cd8f0f6a5dccbc11cdc70456fabb1823830e9642bae8bce3b32b1c04432eeedd",
+      "claimed": "cd8f0f6a5dccbc11cdc70456fabb1823830e9642bae8bce3b32b1c04432eeedd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "bytes": 6086447,
+      "sha256": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab",
+      "claimed": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "bytes": 6086447,
+      "sha256": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab",
+      "claimed": "3ee035f0fc7f2010ba43d6e5ea5c9530922b9973bdcecdb857161ba4bc7cb6ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\repack.vibe",
+      "bytes": 1585,
+      "sha256": "d4f3a19e5174b533309a648d0de9737beca4384e365799de75e0765ced2bd733",
+      "claimed": "d4f3a19e5174b533309a648d0de9737beca4384e365799de75e0765ced2bd733"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\preview\\review-receipt.json",
+      "bytes": 3999,
+      "sha256": "b75b202746741b1d63e69deaa87d0f62ecc49c1314ac5ec80f61317bd528c2cb",
+      "claimed": "b75b202746741b1d63e69deaa87d0f62ecc49c1314ac5ec80f61317bd528c2cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\topology-and-openings.json",
+      "bytes": 200177,
+      "sha256": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673",
+      "claimed": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\respiratory-kinematics.json",
+      "bytes": 208944,
+      "sha256": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e",
+      "claimed": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\semantic-parity.json",
+      "bytes": 19884,
+      "sha256": "72598a22205ff886df1a87dd24ccaecddd8b31dca4f0dde71eab454b01befdf0",
+      "claimed": "72598a22205ff886df1a87dd24ccaecddd8b31dca4f0dde71eab454b01befdf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\hmc-member-sha256.json",
+      "bytes": 2803,
+      "sha256": "45eaca85c6c3202aab879a6a1ae5ccbf3b530facef2fb7d87b7cfbe4c6789c11",
+      "claimed": "45eaca85c6c3202aab879a6a1ae5ccbf3b530facef2fb7d87b7cfbe4c6789c11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\native-model-validation-receipt.json",
+      "bytes": 5611,
+      "sha256": "b00f4f1c959fa089cf57df51b33762099ace501dfba64342f8d0388ea9060c3e",
+      "claimed": "b00f4f1c959fa089cf57df51b33762099ace501dfba64342f8d0388ea9060c3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict-reopen.log",
+      "bytes": 641,
+      "sha256": "1b5463552d09bc455cc0eb5e7d3e7cfb0e3444e7f8c58b6702859fe763d444cb",
+      "claimed": "1b5463552d09bc455cc0eb5e7d3e7cfb0e3444e7f8c58b6702859fe763d444cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\verify-outputs.log",
+      "bytes": 1601,
+      "sha256": "ed8ea559d7f9dbab3b57f374cc4b2736aaf442d53dd3fe848c44021dbfaf41ae",
+      "claimed": "ed8ea559d7f9dbab3b57f374cc4b2736aaf442d53dd3fe848c44021dbfaf41ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\model-parameter-ledger.json",
+      "bytes": 9172,
+      "sha256": "6942b52743ae39413374b4ec1702eaf767f3595efbddfaa4cd04fc7f53ad1226",
+      "claimed": "6942b52743ae39413374b4ec1702eaf767f3595efbddfaa4cd04fc7f53ad1226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\preview\\front-view-assumed.png",
+      "bytes": 681402,
+      "sha256": "af661f177110c7bb4edcd2c8db3f9fd868b0b364ad46e31702dc5d4a7c3aea4d",
+      "claimed": "af661f177110c7bb4edcd2c8db3f9fd868b0b364ad46e31702dc5d4a7c3aea4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\preview\\side-view-assumed.png",
+      "bytes": 629983,
+      "sha256": "effd5c290479f057a9755f0c1e44089f86f99b79b2d4536376e13f2d1bcb12e6",
+      "claimed": "effd5c290479f057a9755f0c1e44089f86f99b79b2d4536376e13f2d1bcb12e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\preview\\three-quarter-view-assumed.png",
+      "bytes": 769970,
+      "sha256": "3ab72b896cb4337a91651155c5e4df73d2ae4bcd78653f6c3e87d88d9a277337",
+      "claimed": "3ab72b896cb4337a91651155c5e4df73d2ae4bcd78653f6c3e87d88d9a277337"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 762560,
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17",
+      "claimed": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.sdfb",
+      "bytes": 316864,
+      "sha256": "c276be9ec7f5267d5be5bd4426fc1cf230053945e1cf06548ecca08f5ae0f9c6",
+      "claimed": "c276be9ec7f5267d5be5bd4426fc1cf230053945e1cf06548ecca08f5ae0f9c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\sections\\axial-mid-thoracic-rib-arch.json",
+      "bytes": 941,
+      "sha256": "2f3c5e944cc5d5bf7987bb1d341a156c42dd7aacd8bb45c303d2c02d7550e6a1",
+      "claimed": "2f3c5e944cc5d5bf7987bb1d341a156c42dd7aacd8bb45c303d2c02d7550e6a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f",
+      "claimed": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1",
+      "claimed": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\authoring\\full-field.vibe",
+      "bytes": 930351,
+      "sha256": "8e4ec6435fff195968579b8177219471bc10fb14007b2c6ba2f72b4dcb19b75a",
+      "claimed": "8e4ec6435fff195968579b8177219471bc10fb14007b2c6ba2f72b4dcb19b75a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 235008,
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3",
+      "claimed": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\right-sixth-rib-subcostal-groove.sdfb",
+      "bytes": 200512,
+      "sha256": "84e137926c7cf874dc24b33be6cc113fad16b14dd5def5098a28818dd8bc2ae9",
+      "claimed": "84e137926c7cf874dc24b33be6cc113fad16b14dd5def5098a28818dd8bc2ae9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2",
+      "claimed": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\authoring\\groove.vibe",
+      "bytes": 55063,
+      "sha256": "ebf321390da7073208539e009eb7209736a79c7db4dc616cd897ad3623a17ad5",
+      "claimed": "ebf321390da7073208539e009eb7209736a79c7db4dc616cd897ad3623a17ad5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\element.n3",
+      "bytes": 38938,
+      "sha256": "5683e640340e32e9629350df6a69fd1d449acf76b881c6efbf3af274157bbba8",
+      "claimed": "5683e640340e32e9629350df6a69fd1d449acf76b881c6efbf3af274157bbba8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\element.shacl.ttl",
+      "bytes": 897,
+      "sha256": "b86fa187b924c2c26f654e307f8d3c9edb1643d1ea550bc4ebcf0674c3112eb7",
+      "claimed": "b86fa187b924c2c26f654e307f8d3c9edb1643d1ea550bc4ebcf0674c3112eb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\element.shex",
+      "bytes": 315,
+      "sha256": "d2fc33bd266f74b5db23a37615ec18bb1fd4984e7160db4e801a1698fd69902e",
+      "claimed": "d2fc33bd266f74b5db23a37615ec18bb1fd4984e7160db4e801a1698fd69902e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\element.rules.n3",
+      "bytes": 609,
+      "sha256": "154eb12c5a7976c45145d4e19880bfdaf603b4b4f1f6c49a763d5244d9814260",
+      "claimed": "154eb12c5a7976c45145d4e19880bfdaf603b4b4f1f6c49a763d5244d9814260"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\manifest.q42.yaml",
+      "bytes": 780,
+      "sha256": "c990a4c76ac19370ffbe07b09c7d92ee14d1cd4b8ff9411e548a8d8946dc1fb5",
+      "claimed": "c990a4c76ac19370ffbe07b09c7d92ee14d1cd4b8ff9411e548a8d8946dc1fb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\element.q42",
+      "bytes": 8000,
+      "sha256": "c56a6ed3c0d35da6325e0db03b112ff5e9eef2b26359d3512e80d7160e38e9a1",
+      "claimed": "c56a6ed3c0d35da6325e0db03b112ff5e9eef2b26359d3512e80d7160e38e9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 8000,
+      "sha256": "7664f9c00735f57659f9c70fe1565d41963548bcccf3efd6cc25fd8b420b8fd4",
+      "claimed": "7664f9c00735f57659f9c70fe1565d41963548bcccf3efd6cc25fd8b420b8fd4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\topology-and-openings.json",
+      "bytes": 200177,
+      "sha256": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673",
+      "claimed": "44d2fcdfee18a72f1ebfdf7c3ab9b5abef2b99390f14d4a736939ffd9aef8673"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\export\\respiratory-kinematics.json",
+      "bytes": 208944,
+      "sha256": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e",
+      "claimed": "b6a1df625a09892389eb046784b99bfa5db07afa7123e8bb087714f07a0d2d3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\author.py",
+      "bytes": 12392,
+      "sha256": "652df353cf291ac57de3207e609ca38fc1deda2414e4fa9e7e783219ea2627ec",
+      "claimed": "652df353cf291ac57de3207e609ca38fc1deda2414e4fa9e7e783219ea2627ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native_helpers.py",
+      "bytes": 25105,
+      "sha256": "b13a8b73e3db426dfb687c174017544638e3d4919845f1f210c667c34073549b",
+      "claimed": "b13a8b73e3db426dfb687c174017544638e3d4919845f1f210c667c34073549b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\package_open_roles.py",
+      "bytes": 27368,
+      "sha256": "fcf88552cb4467f6f8282da9c6f162b527d48fa22e4ff817e88989126c5a7f6c",
+      "claimed": "fcf88552cb4467f6f8282da9c6f162b527d48fa22e4ff817e88989126c5a7f6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\rebind_open_roles.py",
+      "bytes": 1050,
+      "sha256": "cbe1ad86d46f6496691adeba8592f7a1b0e99ecd1c00c891eff95ce916f1b844",
+      "claimed": "cbe1ad86d46f6496691adeba8592f7a1b0e99ecd1c00c891eff95ce916f1b844"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-72\\evidence\\packages\\female-left-rib-1-r2\\female-left-rib-1.10d",
+      "bytes": 244864,
+      "sha256": "ab972128902074e4569ae5ed0c89030d387144d80d6f0bf9fa0255e94ac98032",
+      "claimed": "ab972128902074e4569ae5ed0c89030d387144d80d6f0bf9fa0255e94ac98032"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-72\\active-release.json",
+      "bytes": 611696,
+      "sha256": "8a1da5ac253d80fb5526587dbaa3a2f1f3e2b9f6e5255f02ba2aeefc8abe3005",
+      "claimed": "8a1da5ac253d80fb5526587dbaa3a2f1f3e2b9f6e5255f02ba2aeefc8abe3005"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-73-dispatch\\coordinator-decisions.json",
+      "bytes": 1282,
+      "sha256": "f65258f4e0f035300925e8fdac3c2a41e2e6fd8529597e1c954e4955a9e11441",
+      "claimed": "f65258f4e0f035300925e8fdac3c2a41e2e6fd8529597e1c954e4955a9e11441"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "bytes": 6061884,
+      "sha256": "046c3730da7f33fc8a9c3a88cc3b9df48bce3953a7cf1ec7eb01874cc22d3030"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\full-field\\source-leaf.hmc",
+      "bytes": 2050910,
+      "sha256": "1d24b7bb9507506a2ddcf6bb143f08fef6d6ee6bf7befe24b4e5fd2bdf064d3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\rig-probe\\source-leaf.hmc",
+      "bytes": 1398020,
+      "sha256": "09cace9fec700b6e9d5ef5059d9be6f295adf14812979bfaa525ef72516ce19a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\compact-field\\source-leaf.hmc",
+      "bytes": 2485887,
+      "sha256": "b4fcaf41e40bd01339261303f54470ecca74b43ccf55e2e45b4e2a76d72587ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\field\\source-leaf.hmc",
+      "bytes": 2046823,
+      "sha256": "208f2a3c36c4505878269cc6e14e7382563693cf1ca1c448ec5955d1c6d6d748"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\groove\\source-leaf.hmc",
+      "bytes": 514058,
+      "sha256": "63b60f067b625d6fdadd51af6549e42cffd218b459eab86109ef7325aa8ed42b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\interspace\\source-leaf.hmc",
+      "bytes": 690244,
+      "sha256": "00385fd755b6cb127938bf878869b582a347ed0aa97fea72b67b112db6489b0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\probe\\source-leaf.hmc",
+      "bytes": 1373620,
+      "sha256": "75c10f53ed723d13aa9dc601cd78aad8ae3f376313cbdda7b67b96bf208b1a46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\rig-probe\\source-leaf.hmc",
+      "bytes": 1393927,
+      "sha256": "a0080b3addc391f56957e7cd877f87feb19d3ee07693b3feea42449ca205c528"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\seal-only\\source-leaf.hmc",
+      "bytes": 2033349,
+      "sha256": "84ddb4e08a26c5fa3f573b0c60ab0b6f40ccec68e5fa534c08432a4b9bec21db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole32-diagnostic\\source-leaf.hmc",
+      "bytes": 1563499,
+      "sha256": "4a42f7eeb02bc838d4d8fe532e3b9103830fad39e2666f18b148b4ae03ef213a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole48-diagnostic\\source-leaf.hmc",
+      "bytes": 1846112,
+      "sha256": "d13fce3642b33c37a63d165e855ff357fc871450fb688bad3e8457f9b38d7302"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\groove\\source-leaf.hmc",
+      "bytes": 509961,
+      "sha256": "5a4f0408aacf2a329a74b00e491b6d363630aecb96f2e57185b0b9ade3c546b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\probe\\source-leaf.hmc",
+      "bytes": 1852850,
+      "sha256": "a59abfdf4b6294706cf253cc4c3d04c7d1d910f4337cea0e5033667b334d671f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\sternal\\source-leaf.hmc",
+      "bytes": 411680,
+      "sha256": "de141e7b04fa23c7e4905a52a764384798ebd86fb1a3cae87a33f9909fd79be0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-b\\probe\\source-leaf.hmc",
+      "bytes": 1852866,
+      "sha256": "4fbb67f5f967894e864d738439b1b57f89b69c08dbbe0e91f216ab72c1e377b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-a\\probe\\source-leaf.hmc",
+      "bytes": 1852868,
+      "sha256": "ddadb39432c8a91a87468e9e0c78d9c37859955aac0835ec131a9021ab72e0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.hmc",
+      "bytes": 6061884,
+      "sha256": "046c3730da7f33fc8a9c3a88cc3b9df48bce3953a7cf1ec7eb01874cc22d3030"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\rig-probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 444672,
+      "sha256": "b4c2501b1350871fc960881785f2703fe88fc6569bb005a19c0d63a16eec57e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\full-field\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 762560,
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole48-diagnostic\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 661504,
+      "sha256": "8fe005abaa268d995e90164f3e85d156ebdb90f05962aae4f50e13aa23adddd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole32-diagnostic\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 518656,
+      "sha256": "5141dabf7c0ba381be2fa9b0a879d53d95abd8ea796decbd29ac463b24732328"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\seal-only\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 761728,
+      "sha256": "d23ddeac8342c055a5e16666b71668684e6b9692eec9c264f9e0700ef275246a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\rig-probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 443840,
+      "sha256": "7a56a999abfc83fe3b699c34f5a10fbaa2418a7636fd3c04be6135be1df66bfa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 433856,
+      "sha256": "39078fdaa6128dff4bc3c92931b082c3905d5acb8beab1e8a8c43a3724d8b271"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\interspace\\export\\right-sixth-to-seventh-rib-interspace.10d",
+      "bytes": 312192,
+      "sha256": "906d1188003012f790270d0df354c34d285a00718acd0797bac230cebaeca157"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\groove\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 235008,
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\field\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 761728,
+      "sha256": "d23ddeac8342c055a5e16666b71668684e6b9692eec9c264f9e0700ef275246a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\compact-field\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 761728,
+      "sha256": "aa135d03e8a58c31ac4589a467c2cbd4ea61080c265d3c9bf969d464eaf9c6b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\compact-field\\export\\whole-costal-sampling-mesh.10d",
+      "bytes": 149824,
+      "sha256": "4484085599e45a23c7e590e46f71aca2900baf20680b815969e983115d889a21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\sternal\\export\\sternal-ap-orientation-reference.10d",
+      "bytes": 192960,
+      "sha256": "3aea03673cba23ffad3463c5c8cef3ae20f839977fffb82c247d197fd99f7b9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 580608,
+      "sha256": "96c6f446fdc1a8943b7d70c550d117dfc915cff6b1fd1fed133dd519e8f61fbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\groove\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 232704,
+      "sha256": "9b8b864009a24fe45ecaef313f2ef657d69aca48495316f78e4f6e09a6b70358"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-b\\probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 580608,
+      "sha256": "1367aa9113341ede22b270e6298275a717f987ccaf97dbedbc64919b6a674914"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-a\\probe\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 581568,
+      "sha256": "88b1b11725fe954e57a7d1e79714b25588c4648d757be6f4280fd4b0c85749ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 762560,
+      "sha256": "74b5750bed11f21a87e6e46a829aaa37d1aeec871698494f040f51b3e237ef17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 235008,
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 761728,
+      "sha256": "d23ddeac8342c055a5e16666b71668684e6b9692eec9c264f9e0700ef275246a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 235008,
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.10d",
+      "bytes": 761728,
+      "sha256": "d23ddeac8342c055a5e16666b71668684e6b9692eec9c264f9e0700ef275246a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\right-sixth-rib-subcostal-groove.10d",
+      "bytes": 235008,
+      "sha256": "7290304e15997d223d1600fcf4c30a936343bf2d36dc465353da7230de77e3a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\element.q42",
+      "bytes": 7851,
+      "sha256": "00dbffc04de6e90795140b7e0e432845f47fcac6fa20edb8827ef625b0376d76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 7851,
+      "sha256": "2799c63374f7005a15972b65c0bac12ef5c335d9c262cb4e301c6b671c99704a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\element.q42",
+      "bytes": 8000,
+      "sha256": "c56a6ed3c0d35da6325e0db03b112ff5e9eef2b26359d3512e80d7160e38e9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 8000,
+      "sha256": "7664f9c00735f57659f9c70fe1565d41963548bcccf3efd6cc25fd8b420b8fd4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\element.q42",
+      "bytes": 8000,
+      "sha256": "c56a6ed3c0d35da6325e0db03b112ff5e9eef2b26359d3512e80d7160e38e9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 8000,
+      "sha256": "7664f9c00735f57659f9c70fe1565d41963548bcccf3efd6cc25fd8b420b8fd4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\element.q42",
+      "bytes": 7851,
+      "sha256": "00dbffc04de6e90795140b7e0e432845f47fcac6fa20edb8827ef625b0376d76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 7851,
+      "sha256": "2799c63374f7005a15972b65c0bac12ef5c335d9c262cb4e301c6b671c99704a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 7851,
+      "sha256": "00dbffc04de6e90795140b7e0e432845f47fcac6fa20edb8827ef625b0376d76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\female-bilateral-first-to-twelfth-ribs-true-false-floating-and-subcostal-grooves-skl2.q42",
+      "bytes": 7851,
+      "sha256": "2799c63374f7005a15972b65c0bac12ef5c335d9c262cb4e301c6b671c99704a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\full-field\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole48-diagnostic\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 938,
+      "sha256": "0b730769c5a2ec23bd6501b7e6222d1b7bd9ad6d8a4e79021dd27b4884c12e96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole32-diagnostic\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 936,
+      "sha256": "0b95c1967c54100e6fc9766173d27cfd1a9621e34da4a099567db3a6b174ebc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\field\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "04c4a158e59325836355e6f5e2bfba9f762399e14fc373e207c7db2e009bbf77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\compact-field\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "61dc7ab8ebb4f7664498bec0cdacd7b72226c57b1c4aec3b7259928c900936f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\sternal\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 940,
+      "sha256": "105ad99282178bd3b8a6e86457386688381d70df849f2a836224d15c90dc6f21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "dc5770977185f23b4a886b55f309e7878d37b0e4b50218ba2e8bd2b7122652b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "04c4a158e59325836355e6f5e2bfba9f762399e14fc373e207c7db2e009bbf77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\sections\\midsagittal-thoracic-ap-depth.json",
+      "bytes": 941,
+      "sha256": "04c4a158e59325836355e6f5e2bfba9f762399e14fc373e207c7db2e009bbf77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-e\\full-field\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole48-diagnostic\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 938,
+      "sha256": "79ca4632e93ceae22ef70dde85965ce5611235e801f6b8e9c695e78a4389a9f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\whole32-diagnostic\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 936,
+      "sha256": "547e3493923e6f10833981d9303f5e578b6af6878eacd8ed07fa69e7aaed24ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\interspace\\export\\sections\\coronal-right-sixth-to-seventh-rib-interspace.json",
+      "bytes": 941,
+      "sha256": "86092f03cbbba5048e00b69201b5d434e9dc5b624297ee0c3845b69d74c953e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\groove\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\field\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "4d87d5c1c2d99573a79c3314f3e977d39c82cc08cfa06778d9ef1de3a82c4f8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-d\\compact-field\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "ba8c9fddcec4c66485439566a756c42e643ae5494d066df8206a1f6e5ce15c21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\native-c\\groove\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "6c6b7a28a300e090fb012cf2e8a34743d6a6aba4d8270d7cfead304438dd0193"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "1f1c8a52cb215c7d8cdc7c53f8bc288b3cc20908615550b7d01f5067b223e25f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical-open-roles\\strict\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "4d87d5c1c2d99573a79c3314f3e977d39c82cc08cfa06778d9ef1de3a82c4f8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\strict\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\sections\\coronal-bilateral-rib-series.json",
+      "bytes": 940,
+      "sha256": "4d87d5c1c2d99573a79c3314f3e977d39c82cc08cfa06778d9ef1de3a82c4f8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\ax-ribs-bilateral-1-to-12-r2\\canonical\\export\\sections\\coronal-right-sixth-rib-subcostal-groove.json",
+      "bytes": 940,
+      "sha256": "54b7905be003b3bf840324eceb512aefc02420fb0d0338a1facb7b330a8441f2"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
